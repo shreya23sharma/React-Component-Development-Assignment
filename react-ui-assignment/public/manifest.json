@@ -1,0 +1,16 @@
+{
+  "name": "React UI Components Assignment",
+  "short_name": "UI Components",
+  "description": "InputField and DataTable components built with React, TypeScript, and TailwindCSS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
